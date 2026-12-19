@@ -46,7 +46,7 @@ Drag the top bar to move the answer. Double-click it to reset its position. Call
 
 **Screen** defaults to Hold answer. Press Control–Option–R to scan again, choose Auto for stable changes, or Once to stop capturing after a single scan.
 
-**Call audio** uses the selected app for questions and your microphone for context. Choose Mic test to ask questions aloud. Both channels remain captured in Mic test, but only microphone speech is used for answers. Switching inputs clears earlier answers.
+**Call audio** uses the selected app for questions. Your microphone provides context, including any clarification you ask. If the window stream is quiet, Topline may request system audio recording permission to receive sound from the selected app and its helper processes. Other tabs in that app may be heard. Check the **Call** line for **Receiving** or **Receiving (direct)** while someone speaks. Choose Mic test to ask questions aloud. Both channels remain captured in Mic test, but only microphone speech is used for answers. Switching inputs clears earlier answers.
 
 ## Updates
 
