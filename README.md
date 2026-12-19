@@ -12,7 +12,7 @@ Topline is a menu bar app for Macs with an M-series chip running macOS 26 or lat
 3. Try **Preview overlay** before signing in. For live answers, choose **Continue with ChatGPT** and review the permissions.
 4. Choose **Screen** or **Call audio**, select a window and grant macOS access when prompted. Press **Control–Option–P** to stop.
 
-**First launch.** This build is ad hoc signed and has not been notarized by Apple. If macOS blocks it, check that the download came from this repository, verify the checksum below, and review [Apple’s instructions for opening a trusted app](https://support.apple.com/en-us/102445). If you trust the build, look for **Open Anyway** under **System Settings → Privacy & Security**.
+**First launch.** This release is signed by Offerbee Labs LLC and notarized by Apple. On first launch macOS may ask you to confirm the download. Choose **Continue with ChatGPT** to sign in or restore your session. macOS may ask for Keychain access when upgrading from older builds.
 
 To verify the download, save the DMG and checksum in Downloads and run the following in Terminal. The result should say OK.
 
@@ -42,7 +42,11 @@ Your ChatGPT plan limits apply. The overlay may appear in screen shares. Hiding 
 | D | Dismiss and clear answer history |
 | = / − | Adjust text size |
 
-Drag the top bar to move the answer. Double-click it to reset its position. On calls, select **New answer** when you’re ready to move on.
+Drag the top bar to move the answer. Double-click it to reset its position. Call answers advance automatically when a new response is ready. Use the arrow shortcuts to return to an earlier answer. Pause clears the current session.
+
+**Screen** defaults to Hold answer. Press Control–Option–R to scan again, choose Auto for stable changes, or Once to stop capturing after a single scan.
+
+**Call audio** uses the selected app for questions and your microphone for context. Choose Mic test to ask questions aloud. Both channels remain captured in Mic test, but only microphone speech is used for answers. Switching inputs clears earlier answers.
 
 ## Updates
 
